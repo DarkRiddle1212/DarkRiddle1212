@@ -1,16 +1,29 @@
-## Hi there 👋
+# Owoade Emmanuel
 
-<!--
-**DarkRiddle1212/DarkRiddle1212** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack software developer building AI, DataOps & SaaS products.
+Next.js · TypeScript · Python · Flutter · Supabase
 
-Here are some ideas to get you started:
+Based in Lagos, Nigeria. Open to full-stack / software developer roles — remote, hybrid, or on-site.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open source
+
+- **NiceGUI** — 2 merged PRs (DataFrame index handling in aggrid/table `from_pandas`; `DEFAULT_LOCAL_SCOPE` runtime resolution)
+- **Inbox Zero** — PR #4802: stopping LLM retry stacking (12 requests per model → one retry owner), rate-limit duration parsing, quota-error handling, tool side-effect replay veto
+
+## Selected work
+
+- **Portfolio** — https://darkriddle1212.github.io/
+- **BMW M4 Concept** — cinematic product concept site
+- **SABLE Atelier** — luxury fashion concept site
+- AI/SaaS products: ReviewSense, HireNG, DreamSense, Flux, Luma
+
+## Writing
+
+- dev.to — https://dev.to/owoadeemmanuel
+
+## Elsewhere
+
+- LinkedIn — https://www.linkedin.com/in/owoade-emmanuel/
+- Portfolio — https://darkriddle1212.github.io/
+
+> Discipline looks boring until it starts printing results.
