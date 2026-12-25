@@ -1,29 +1,35 @@
 # Owoade Emmanuel
 
-Full-stack software developer building AI, DataOps & SaaS products.
+Full-stack software developer building AI, DataOps and SaaS products.
 Next.js · TypeScript · Python · Flutter · Supabase
 
-Based in Lagos, Nigeria. Open to full-stack / software developer roles — remote, hybrid, or on-site.
+Based in Lagos, Nigeria. Open to full-stack and software developer roles, remote, hybrid or on-site.
 
 ## Open source
 
-- **NiceGUI** — 2 merged PRs (DataFrame index handling in aggrid/table `from_pandas`; `DEFAULT_LOCAL_SCOPE` runtime resolution)
-- **Inbox Zero** — PR #4802: stopping LLM retry stacking (12 requests per model → one retry owner), rate-limit duration parsing, quota-error handling, tool side-effect replay veto
+7 merged pull requests in external projects, with more in review.
+
+- **microsoft/apm**: merged PR #7409: clearer CLI refusal, cleanup and remedy messages, shipping in the next release. PR #8012 keeps `apm mcp` command hints on one line in narrow terminals.
+- **NiceGUI**: 3 merged PRs, including a fix for overlapping async refreshable refreshes duplicating content.
+- **Stigmer**: 2 merged PRs in the TypeScript client and CLI. Named a Founding Builder.
+- **agentest**: merged PR fixing the issue it closed.
+- **Inbox Zero**: PR #4802 open: stopping LLM retry stacking, rate limit duration parsing, quota error handling and tool side effect replay veto.
 
 ## Selected work
 
-- **Portfolio** — https://darkriddle1212.github.io/
-- **BMW M4 Concept** — cinematic product concept site
-- **SABLE Atelier** — luxury fashion concept site
-- AI/SaaS products: ReviewSense, HireNG, DreamSense, Flux, Luma
+- **Portfolio**: https://darkriddle1212.github.io/
+- **FrontDesk AI**: voice front desk for hotels, built for the AWS Amplify and Twilio hackathons: https://github.com/DarkRiddle1212/frontdesk-ai
+- **BMW M4 Concept**: cinematic product concept site
+- **SABLE Atelier**: luxury fashion concept site
+- AI and SaaS products: ReviewSense, HireNG, DreamSense, Flux, Luma
 
 ## Writing
 
-- dev.to — https://dev.to/owoadeemmanuel
+- dev.to: https://dev.to/owoadeemmanuel
 
 ## Elsewhere
 
-- LinkedIn — https://www.linkedin.com/in/owoade-emmanuel/
-- Portfolio — https://darkriddle1212.github.io/
+- LinkedIn: https://www.linkedin.com/in/owoade-emmanuel/
+- Portfolio: https://darkriddle1212.github.io/
 
 > Discipline looks boring until it starts printing results.
