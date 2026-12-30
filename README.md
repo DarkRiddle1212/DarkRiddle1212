@@ -7,11 +7,11 @@ Based in Lagos, Nigeria. Open to full-stack and software developer roles, remote
 
 ## Open source
 
-7 merged pull requests in external projects, with more in review.
+8 merged pull requests in external projects, with more in review.
 
 - **microsoft/apm**: merged PR #7409: clearer CLI refusal, cleanup and remedy messages, shipping in the next release. PR #8012 keeps `apm mcp` command hints on one line in narrow terminals.
 - **NiceGUI**: 3 merged PRs, including a fix for overlapping async refreshable refreshes duplicating content.
-- **Stigmer**: 2 merged PRs in the TypeScript client and CLI. Named a Founding Builder.
+- **Stigmer**: 3 merged PRs in the TypeScript client and CLI, including merged PR #4264: fix(sdk): include lucide-react in the chat install line. Named a Founding Builder.
 - **agentest**: merged PR fixing the issue it closed.
 - **Inbox Zero**: PR #4802 open: stopping LLM retry stacking, rate limit duration parsing, quota error handling and tool side effect replay veto.
 
